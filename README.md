@@ -373,7 +373,8 @@ This dashboard focuses on marketplace revenue, order performance, category contr
 
 ### Dashboard Preview
 
-![Olist Revenue and Growth Overview](upload/Revenue%20Overview.webp)
+
+![Olist Revenue and Growth Overview](upload/Revenue%20Overview.png)
 
 ### Page 2: Customer & Delivery Experience
 
@@ -409,7 +410,7 @@ This dashboard focuses on customer retention, purchasing behavior, delivery perf
 
 ### Dashboard Preview
 
-![Olist Customer and Delivery Experience](upload/Customer%Overview.png)
+![Olist Customer and Delivery Experience](upload/Customer%20Overview.png)
 
 ## 📐 7. Data Modeling & DAX Measures
 

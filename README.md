@@ -409,7 +409,7 @@ This dashboard focuses on customer retention, purchasing behavior, delivery perf
 
 ### Dashboard Preview
 
-![Olist Customer and Delivery Experience](upload/Customer%20Overview.webp)
+![Olist Customer and Delivery Experience](upload/Customer%Overview.png)
 
 ## 📐 7. Data Modeling & DAX Measures
 

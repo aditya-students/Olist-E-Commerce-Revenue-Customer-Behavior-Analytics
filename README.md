@@ -12,6 +12,15 @@ The project combines **PostgreSQL for database management and SQL analysis, Pyth
 
 The analysis goes beyond traditional reporting by transforming raw transactional data into meaningful business insights and actionable recommendations.
 
+### Dashboard Preview
+
+![Olist Customer and Delivery Experience](upload/Customer%20Overview.png)
+
+### Dashboard Preview
+
+
+![Olist Revenue and Growth Overview](upload/Revenue%20Overview.png)
+
 ## 🎯 Business Objectives
 
 The analysis addresses the following business questions:
@@ -371,10 +380,7 @@ This dashboard focuses on marketplace revenue, order performance, category contr
 - The top five product categories generated approximately 40% of total revenue.
 - Freight charges represented approximately 16.63% of product revenue.
 
-### Dashboard Preview
 
-
-![Olist Revenue and Growth Overview](upload/Revenue%20Overview.png)
 
 ### Page 2: Customer & Delivery Experience
 
@@ -408,9 +414,7 @@ This dashboard focuses on customer retention, purchasing behavior, delivery perf
 - Regions with higher freight costs and late delivery rates require operational attention.
 - Repeat customer acquisition and retention should become major business priorities.
 
-### Dashboard Preview
 
-![Olist Customer and Delivery Experience](upload/Customer%20Overview.png)
 
 ## 📐 7. Data Modeling & DAX Measures
 
